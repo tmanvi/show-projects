@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Counter App</h1>
+        <div class="counter-box">
+        <button id="decrease">-</button>
+        <span id="counterBtn">0</span>
+        <button id="increase">+</button>
+        </div>
+        <div>
+        <button id="restart">Restart</button>
+        </div>
+    </div>
+    <script>
+        let counterTag = document.querySelector("#counterBtn");
+        let counterBtn = localStorage.getItem("counterBtn");
+        const decreaseBtn = document.querySelector("#decrease");
+        const increaseBtn = document.querySelector("#increase");
+        const restartBtn = document.querySelector("#restart");
+
+        counterTag.innerHTML = counterBtn;
+
+        decreaseBtn.addEventListener("click", () => {
+            if(counterBtn > 0)
+        {
+            counterBtn--;
+        }
+            console.log(counterBtn);
+            counterTag.innerHTML = counterBtn;
+            localStorage.setItem("counterBtn", counterBtn);
+        });
+
+        increaseBtn.addEventListener("click", () => {
+            counterBtn++;
+            console.log(counterBtn);
+            counterTag.innerHTML = counterBtn;
+            localStorage.setItem("counterBtn", counterBtn);
+        });
+
+        restartBtn.addEventListener("click", () => {
+            counterBtn = 0;
+            counterTag.innerHTML = counterBtn;
+            localStorage.setItem("counterBtn", counterBtn);
+        });
+
+        //counterValue.innerHTML = 8;
+         
+        localStorage.setItem("name", "Manvi");
+    </script>
+</body>
+</html>

@@ -26,8 +26,6 @@
     height:100vh;
     object-fit:cover;
     position:absolute;
-    top:0;
-    left:0;
 }
 
 .overlay{
@@ -48,9 +46,9 @@
 }
 
 .content h1{
-    font-size:65px;
-    margin-bottom:25px;
-    gap:15px;
+    font-size:35px;
+    margin-bottom:15px;
+    gap:10px;
 }
 
 .content p{
@@ -141,7 +139,6 @@
     background:white;
     color:#0a4b78;
     transform:translateY(-3px);
-    box-shadow:0 8px 20px rgba(255,255,255,0.3);
 }
 
 .hamburger{
@@ -179,7 +176,7 @@
     }
 
     .nav-links li{
-        width:170px;
+        width:100px;
         text-align:center;
     }
 }
@@ -564,10 +561,10 @@
         </div>
         <div class="hamburger">ᯓ➤</div>
         <ul class="nav-links active">
-            <li>Home</li>
-            <li>Services</li>
-            <li>About us</li>
-            <li>Contact us</li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#contact">Contact us</a></li>
         </ul>
     </nav>
      <script>
@@ -598,7 +595,7 @@ strategies designed for business growth.</p>
         </div>
         </section>
         <h1></h1>
-<section class="services">
+<section class="services" id="services">
 
 <h1>Our Services</h1>
 
@@ -664,7 +661,7 @@ to grow faster online.
 
 </section>
 
-            <section class="choose">
+            <section class="choose" id="choose">
 
                     <h1>Why Choose Us?</h1>
 
@@ -706,7 +703,7 @@ to grow faster online.
 
             <!--ABOUT US SECTION-->
 
-            <section class="team">
+            <section class="team" id="about">
 
                 <h1>Meet Our Expert Team</h1>
                 <p>Our talented professionals are dedicated to delivering innovative digital solutions.</p>
@@ -738,7 +735,7 @@ to grow faster online.
 
             </section>
             <!--Client Testimonials-->
-            <section class="testimonial">
+            <section class="testimonial" id="about">
 
                     <h1>What Our Clients Say</h1>
 
@@ -773,7 +770,7 @@ to grow faster online.
 
             </section>
             <!--Footer section-->
-            <footer class="footer">
+            <footer class="footer" id="contact">
 
                 <div class="footer-container">
 
